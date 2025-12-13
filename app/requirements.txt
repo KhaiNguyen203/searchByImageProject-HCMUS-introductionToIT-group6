@@ -1,0 +1,9 @@
+os
+gradio
+google.generativeai
+numpy
+urllib.parse
+json
+traceback
+re
+pillow
